@@ -1,0 +1,15 @@
+# 数据与产出（体积大、可重新生成）
+data/mnist/
+outputs/checkpoints/*.pth
+outputs/figures/**/*.png
+outputs/tables/*.csv
+outputs/logs/*
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 保留空目录占位
+!outputs/**/.gitkeep
